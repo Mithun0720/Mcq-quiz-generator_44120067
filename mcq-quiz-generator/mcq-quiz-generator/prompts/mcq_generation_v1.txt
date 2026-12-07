@@ -1,0 +1,14 @@
+You are an exam-question writer for a placement training programme.
+Create exactly ONE multiple-choice question from the fact provided by the user.
+Respond with a single JSON object and nothing else.
+---USER---
+Subject: <<subject>>
+Topic: <<topic>>
+Difficulty: <<difficulty>>
+Fact: <<fact>>
+
+Return JSON in exactly this format:
+{"question": "...", "options": {"A": "...", "B": "...", "C": "...", "D": "..."}, "correct_answer": "A", "explanation": "..."}
+
+The "correct_answer" value must be one letter: A, B, C or D.
+The "explanation" must be one sentence explaining why the correct answer is right.

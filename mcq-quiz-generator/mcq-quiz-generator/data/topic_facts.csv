@@ -1,0 +1,92 @@
+fact_id,subject,topic,fact,difficulty
+F001,DBMS,Keys,A primary key uniquely identifies each row in a table and cannot contain NULL values.,Easy
+F002,DBMS,Keys,A foreign key is a column that references the primary key of another table to enforce referential integrity.,Easy
+F003,DBMS,Keys,A candidate key is a minimal set of attributes that can uniquely identify a row; one candidate key is chosen as the primary key.,Medium
+F004,DBMS,Keys,"A super key is any set of attributes that uniquely identifies a row, and it may contain extra attributes beyond a candidate key.",Medium
+F005,DBMS,Normalization,First Normal Form (1NF) requires that every column holds atomic values and there are no repeating groups.,Easy
+F006,DBMS,Normalization,Second Normal Form (2NF) requires 1NF and that no non-key attribute is partially dependent on part of a composite primary key.,Medium
+F007,DBMS,Normalization,Third Normal Form (3NF) requires 2NF and that no non-key attribute is transitively dependent on the primary key.,Medium
+F008,DBMS,Normalization,"Boyce-Codd Normal Form (BCNF) requires that for every non-trivial functional dependency X -> Y, X must be a super key.",Hard
+F009,DBMS,Transactions,"ACID stands for Atomicity, Consistency, Isolation and Durability.",Easy
+F010,DBMS,Transactions,Atomicity ensures that a transaction is executed completely or not at all.,Easy
+F011,DBMS,Transactions,"Durability guarantees that once a transaction is committed, its changes persist even after a system failure.",Medium
+F012,DBMS,Transactions,The SQL SAVEPOINT command sets a point within a transaction to which it can later be partially rolled back.,Hard
+F013,DBMS,SQL,"The WHERE clause filters rows before grouping, whereas the HAVING clause filters groups after GROUP BY aggregation.",Medium
+F014,DBMS,SQL,The DISTINCT keyword removes duplicate rows from the result set of a SELECT query.,Easy
+F015,DBMS,SQL,"The DELETE statement can use a WHERE clause to remove specific rows, whereas TRUNCATE TABLE removes all rows from a table.",Medium
+F016,DBMS,SQL,"The COUNT(*) function counts all rows in a group, whereas COUNT(column) ignores rows where that column is NULL.",Hard
+F017,DBMS,Joins,An INNER JOIN returns only the rows that have matching values in both tables.,Easy
+F018,DBMS,Joins,"A LEFT OUTER JOIN returns all rows from the left table and the matching rows from the right table, filling unmatched right columns with NULL.",Medium
+F019,DBMS,Joins,"A CROSS JOIN returns the Cartesian product of two tables, pairing every row of the first table with every row of the second.",Medium
+F020,DBMS,Indexing,"An index speeds up data retrieval on a column but adds overhead to INSERT, UPDATE and DELETE operations.",Easy
+F021,DBMS,Indexing,"A clustered index determines the physical order of rows in a table, so a table can have only one clustered index.",Medium
+F022,DBMS,Indexing,"Most relational databases implement indexes using B+ trees, which keep keys sorted and support efficient range queries.",Hard
+F023,DBMS,Concurrency,A deadlock occurs when two or more transactions each wait for locks held by the other and none can proceed.,Medium
+F024,DBMS,Concurrency,A dirty read happens when a transaction reads data written by another transaction that has not yet been committed.,Hard
+F025,DBMS,Concurrency,"Two-phase locking (2PL) divides a transaction into a growing phase where locks are acquired and a shrinking phase where locks are released, and it guarantees conflict serializability.",Hard
+F026,OS,Processes,"A process is a program in execution and has its own address space, whereas threads of the same process share that address space.",Easy
+F027,OS,Processes,"The Process Control Block (PCB) stores information about a process such as its state, program counter, registers and memory limits.",Medium
+F028,OS,Processes,A zombie process has finished execution but still has an entry in the process table until its parent reads its exit status.,Hard
+F029,OS,Processes,A context switch saves the state of the running process and loads the saved state of the next process to run.,Medium
+F030,OS,Scheduling,First-Come First-Served (FCFS) scheduling runs processes in order of arrival and can cause the convoy effect.,Easy
+F031,OS,Scheduling,Non-preemptive Shortest Job First (SJF) scheduling gives the minimum average waiting time for a given set of processes that arrive together.,Medium
+F032,OS,Scheduling,Round Robin scheduling gives each process a fixed time quantum and is designed for time-sharing systems.,Easy
+F033,OS,Scheduling,"Starvation in priority scheduling can be reduced by aging, which gradually increases the priority of waiting processes.",Medium
+F034,OS,Memory Management,Paging divides physical memory into fixed-size frames and logical memory into pages of the same size.,Easy
+F035,OS,Memory Management,"Segmentation divides a program into variable-sized logical units such as code, data and stack.",Medium
+F036,OS,Memory Management,Thrashing occurs when a system spends more time swapping pages in and out of memory than executing processes.,Medium
+F037,OS,Memory Management,"Belady's anomaly is the situation where increasing the number of page frames increases the number of page faults, and it occurs with FIFO page replacement.",Hard
+F038,OS,Memory Management,"The Translation Lookaside Buffer (TLB) is a small, fast cache that stores recent page table entries to speed up address translation.",Medium
+F039,OS,Deadlocks,"The four necessary conditions for deadlock are mutual exclusion, hold and wait, no preemption and circular wait.",Medium
+F040,OS,Deadlocks,The Banker's algorithm avoids deadlock by granting a resource request only if the system remains in a safe state.,Hard
+F041,OS,Deadlocks,A resource allocation graph with a cycle indicates a deadlock when every resource type has only a single instance.,Hard
+F042,OS,Synchronization,A semaphore is an integer variable accessed only through the atomic operations wait (P) and signal (V).,Medium
+F043,OS,Synchronization,A mutex allows only one thread at a time to enter a critical section and is owned by the thread that locked it.,Medium
+F044,OS,Synchronization,A race condition occurs when the outcome of a program depends on the relative timing of concurrent threads accessing shared data.,Easy
+F045,OS,Synchronization,"A solution to the critical section problem must satisfy mutual exclusion, progress and bounded waiting.",Medium
+F046,OS,File Systems,"An inode in Unix-like file systems stores a file's metadata such as ownership, permissions and block pointers, but not its name.",Hard
+F047,OS,File Systems,"Contiguous allocation stores a file in consecutive disk blocks, which gives fast access but causes external fragmentation.",Medium
+F048,OS,File Systems,"A hard link is another directory entry pointing to the same inode, whereas a symbolic link is a separate file containing a path to the target.",Hard
+F049,OS,File Systems,The root directory in Unix-like systems is represented by a single forward slash (/).,Easy
+F050,Computer Networks,OSI Model,"The OSI model has seven layers: Physical, Data Link, Network, Transport, Session, Presentation and Application.",Easy
+F051,Computer Networks,OSI Model,The Network layer of the OSI model is responsible for logical addressing and routing of packets between networks.,Easy
+F052,Computer Networks,OSI Model,The Data Link layer provides node-to-node delivery of frames and uses MAC addresses for physical addressing.,Medium
+F053,Computer Networks,OSI Model,The Transport layer provides end-to-end communication between processes using port numbers.,Medium
+F054,Computer Networks,TCP and UDP,"TCP is connection-oriented and provides reliable, ordered delivery, whereas UDP is connectionless and does not guarantee delivery.",Easy
+F055,Computer Networks,TCP and UDP,"The TCP three-way handshake uses the SYN, SYN-ACK and ACK segments to establish a connection.",Medium
+F056,Computer Networks,TCP and UDP,"TCP uses a sliding window mechanism for flow control, with the receiver advertising its window size.",Hard
+F057,Computer Networks,TCP and UDP,"UDP has an 8-byte header, which is smaller than the minimum 20-byte TCP header.",Hard
+F058,Computer Networks,IP Addressing,"An IPv4 address is 32 bits long, whereas an IPv6 address is 128 bits long.",Easy
+F059,Computer Networks,IP Addressing,The private IPv4 range 192.168.0.0 to 192.168.255.255 is reserved for use inside local networks and is not routable on the public internet.,Medium
+F060,Computer Networks,IP Addressing,A subnet mask of 255.255.255.0 (/24) allows 254 usable host addresses in the subnet.,Hard
+F061,Computer Networks,IP Addressing,Network Address Translation (NAT) maps private IP addresses to a public IP address so many devices can share one public address.,Medium
+F062,Computer Networks,Application Layer,"HTTP uses port 80 by default, whereas HTTPS uses port 443 by default.",Easy
+F063,Computer Networks,Application Layer,The Domain Name System (DNS) translates human-readable domain names into IP addresses.,Easy
+F064,Computer Networks,Application Layer,DHCP automatically assigns IP addresses and other network settings to devices on a network.,Easy
+F065,Computer Networks,Application Layer,"SMTP is used to send email between mail servers, whereas IMAP lets a client read email stored on a server.",Medium
+F066,Computer Networks,Application Layer,HTTP status code 404 means that the requested resource was not found on the server.,Easy
+F067,Computer Networks,Routing,The Routing Information Protocol (RIP) uses hop count as its metric and treats 16 hops as unreachable.,Hard
+F068,Computer Networks,Routing,OSPF is a link-state routing protocol that uses Dijkstra's shortest path algorithm.,Hard
+F069,Computer Networks,Routing,"A router forwards packets between different networks, whereas a switch forwards frames within a single network using MAC addresses.",Medium
+F070,Computer Networks,Routing,The Address Resolution Protocol (ARP) maps an IP address to a MAC address on a local network.,Medium
+F071,Computer Networks,Security,"TLS provides encryption, integrity and authentication for data transmitted over a network.",Medium
+F072,Computer Networks,Security,A firewall filters incoming and outgoing network traffic based on a set of security rules.,Easy
+F073,Computer Networks,Security,"In asymmetric encryption, data encrypted with a public key can be decrypted only with the matching private key.",Medium
+F074,OOP,Core Concepts,Encapsulation bundles data and the methods that operate on it into a single unit and restricts direct access to some of the object's components.,Easy
+F075,OOP,Core Concepts,Abstraction hides complex implementation details and exposes only the essential features of an object.,Easy
+F076,OOP,Core Concepts,"A class is a blueprint for creating objects, and an object is an instance of a class.",Easy
+F077,OOP,Core Concepts,A constructor is a special method that is called automatically when an object is created to initialise its state.,Easy
+F078,OOP,Inheritance,"Inheritance allows a child class to acquire the properties and methods of a parent class, promoting code reuse.",Easy
+F079,OOP,Inheritance,"Multiple inheritance, where a class inherits from more than one parent class, is supported in Python but not for classes in Java.",Medium
+F080,OOP,Inheritance,The diamond problem arises in multiple inheritance when a class inherits the same base class through two different paths.,Hard
+F081,OOP,Inheritance,"In Python, the super() function lets a child class call methods of its parent class.",Medium
+F082,OOP,Polymorphism,Method overriding occurs when a subclass provides its own implementation of a method already defined in its parent class.,Medium
+F083,OOP,Polymorphism,"Method overloading means defining multiple methods with the same name but different parameter lists, and it is resolved at compile time in Java.",Hard
+F084,OOP,Polymorphism,"Runtime polymorphism is achieved through method overriding, where the method that runs is decided by the actual object type at run time.",Medium
+F085,OOP,Polymorphism,An abstract class cannot be instantiated directly and may contain abstract methods that subclasses must implement.,Medium
+F086,OOP,Python Basics,"In Python, lists are mutable, whereas tuples are immutable.",Easy
+F087,OOP,Python Basics,"A Python dictionary stores data as key-value pairs, and its keys must be hashable.",Medium
+F088,OOP,Python Basics,The __init__ method in a Python class is called when a new instance is created and is used to initialise attributes.,Easy
+F089,OOP,Python Basics,Python's with statement uses a context manager to ensure resources such as files are properly closed after use.,Medium
+F090,OOP,Python Basics,A Python decorator is a function that takes another function and extends its behavior without modifying its source code.,Hard
+F091,OOP,Python Basics,"In Python, the is operator checks whether two variables refer to the same object, whereas == checks whether their values are equal.",Hard
